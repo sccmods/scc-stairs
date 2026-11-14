@@ -180,6 +180,20 @@ constexpr int kTable = 4096, kProbe = 8;
 Entry g_tab[kTable];
 unsigned g_useClock = 0;
 
+// An evicted entry that had cleared the model's feet IK puts it back, if the model is still a live
+// CSCAnimModel of the same actor (checked under SEH: it may be freed, or its memory reused).
+constexpr DWORD kAnimModelVtbl = 0x010DAB54;
+void RestoreEvicted(const Entry* e) {
+    if (!e->model || !e->feetIKOff || !e->actor) return;
+    BYTE* m = const_cast<BYTE*>(e->model);
+    __try {
+        if (*reinterpret_cast<const DWORD*>(m) == kAnimModelVtbl &&
+            *reinterpret_cast<const BYTE* const*>(m + kActorOfs) == e->actor)
+            m[kFeetIKOfs] = 1;
+    } __except (EXCEPTION_EXECUTE_HANDLER) {
+    }
+}
+
 Entry* Find(const BYTE* model) {
     unsigned h = (static_cast<unsigned>(reinterpret_cast<UINT_PTR>(model)) >> 3) * 2654435761u;
     int base = static_cast<int>(h >> 20) & (kTable - 1);
@@ -189,7 +203,7 @@ Entry* Find(const BYTE* model) {
         if (e->model == model) return e;
         if (!victim || !e->model || (victim->model && e->lastUse < victim->lastUse)) victim = e;
     }
-    // No write to the old model: it may be freed already, and its memory reused by something else.
+    RestoreEvicted(victim);
     memset(victim, 0, sizeof(*victim));
     victim->model = model;
     return victim;
