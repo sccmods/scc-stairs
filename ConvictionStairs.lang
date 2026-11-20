@@ -13,7 +13,6 @@ da=GLIDENDE TRAPPER
 ru=ПЛАВНЫЕ ЛЕСТНИЦЫ
 uk=ПЛАВНІ СХОДИ
 zh=平滑楼梯
-ar=سلالم سلسة
 
 en=Characters walk smoothly up and down stairs.
 fr=Les personnages montent et descendent les escaliers en douceur.
@@ -27,7 +26,6 @@ da=Figurer går glidende op og ned ad trapper.
 ru=Персонажи плавно ходят по лестницам вверх и вниз.
 uk=Персонажі плавно ходять сходами вгору й униз.
 zh=角色上下楼梯更平滑。
-ar=تصعد الشخصيات السلالم وتنزلها بسلاسة.
 
 en=ENABLE
 fr=ACTIVER
@@ -41,7 +39,6 @@ da=AKTIVÉR
 ru=ВКЛЮЧИТЬ
 uk=УВІМКНУТИ
 zh=启用
-ar=تفعيل
 
 en=Turns this mod's effect on.
 fr=Active l'effet de ce mod.
@@ -55,7 +52,6 @@ da=Slår moddens effekt til.
 ru=Включает эффект этого мода.
 uk=Вмикає дію цього моду.
 zh=开启此模组的效果。
-ar=يشغل تأثير هذا التعديل.
 
 en=ONLY THE PLAYER
 fr=JOUEUR UNIQUEMENT
@@ -69,7 +65,6 @@ da=KUN SPILLEREN
 ru=ТОЛЬКО ИГРОК
 uk=ЛИШЕ ГРАВЕЦЬ
 zh=仅限玩家
-ar=اللاعب فقط
 
 en=Only you get smooth stairs, not other characters.
 fr=Vous seul en profitez, pas les autres personnages.
@@ -83,7 +78,6 @@ da=Kun du får glidende trapper, ikke andre figurer.
 ru=Плавные лестницы только для вас, не для других персонажей.
 uk=Плавні сходи лише для вас, не для інших персонажів.
 zh=只有你享有平滑楼梯，其他角色不受影响。
-ar=أنت فقط تحصل على السلالم السلسة، لا الشخصيات الأخرى.
 
 en=SLOPE WINDOW
 fr=FENÊTRE DE PENTE
@@ -97,7 +91,6 @@ da=HÆLDNINGSVINDUE
 ru=ОКНО УКЛОНА
 uk=ВІКНО НАХИЛУ
 zh=坡度窗口
-ar=مدى قياس الميل
 
 en=How far ahead the stair slope is measured.
 fr=Distance devant vous sur laquelle la pente est mesurée.
@@ -111,7 +104,6 @@ da=Hvor langt frem trappens hældning måles.
 ru=Как далеко вперед измеряется уклон лестницы.
 uk=Як далеко вперед вимірюється нахил сходів.
 zh=向前测量楼梯坡度的距离。
-ar=المسافة الأمامية التي يقاس فيها ميل السلم.
 
 en=SLOPE SMOOTH
 fr=LISSAGE DE PENTE
@@ -125,7 +117,6 @@ da=HÆLDNINGSUDJÆVNING
 ru=СГЛАЖИВАНИЕ УКЛОНА
 uk=ЗГЛАДЖУВАННЯ НАХИЛУ
 zh=坡度平滑
-ar=تنعيم الميل
 
 en=Higher = steadier, lower = reacts faster.
 fr=Plus haut = plus stable, plus bas = réagit plus vite.
@@ -139,7 +130,6 @@ da=Højere = mere stabil, lavere = reagerer hurtigere.
 ru=Выше = стабильнее, ниже = быстрее реакция.
 uk=Більше = стабільніше, менше = швидша реакція.
 zh=越高 = 越稳定，越低 = 反应越快。
-ar=أعلى = أكثر ثباتا، أقل = استجابة أسرع.
 
 en=FOLLOW DISTANCE
 fr=DISTANCE DE SUIVI
@@ -153,7 +143,6 @@ da=FØLGEAFSTAND
 ru=ДИСТАНЦИЯ СЛЕДОВАНИЯ
 uk=ВІДСТАНЬ СТЕЖЕННЯ
 zh=跟随距离
-ar=مسافة التتبع
 
 en=Higher = less bobbing on each step.
 fr=Plus haut = moins de rebond à chaque marche.
@@ -167,7 +156,6 @@ da=Højere = mindre vippen på hvert trin.
 ru=Выше = меньше покачивания на каждой ступеньке.
 uk=Більше = менше погойдування на кожній сходинці.
 zh=越高 = 每级台阶的起伏越小。
-ar=أعلى = اهتزاز أقل على كل درجة.
 
 en=SETTLE TIME
 fr=STABILISATION
@@ -181,7 +169,6 @@ da=INDSVINGNINGSTID
 ru=ВРЕМЯ ОСЕДАНИЯ
 uk=ЧАС ОСІДАННЯ
 zh=稳定时间
-ar=وقت الاستقرار
 
 en=How long the body takes to settle on steps.
 fr=Temps que met le corps à se poser sur les marches.
@@ -195,7 +182,6 @@ da=Hvor længe kroppen er om at falde til ro på trinene.
 ru=Сколько времени тело оседает на ступеньках.
 uk=Скільки часу тіло осідає на сходинках.
 zh=身体在台阶上稳定所需的时间。
-ar=المدة التي يحتاجها الجسد للاستقرار على الدرجات.
 
 en=FOOT BIAS
 fr=DÉCALAGE DES PIEDS
@@ -209,7 +195,6 @@ da=FODFORSKYDNING
 ru=СМЕЩЕНИЕ СТОП
 uk=ЗСУВ СТУПНІВ
 zh=脚部偏移
-ar=إزاحة القدم
 
 en=Raise if the body floats on stairs, lower if feet sink.
 fr=Augmentez si le corps flotte sur les marches, baissez si les pieds s'enfoncent.
@@ -223,7 +208,6 @@ da=Hæv, hvis kroppen svæver på trapper, sænk, hvis fødderne synker.
 ru=Повысьте, если тело парит над лестницей, понизьте, если ноги проваливаются.
 uk=Збільште, якщо тіло зависає над сходами, зменште, якщо ноги провалюються.
 zh=身体在楼梯上悬空时调高，脚陷入时调低。
-ar=ارفعه إن طفا الجسد فوق السلالم، واخفضه إن غاصت القدمان.
 
 en=STAIR SLOPE
 fr=PENTE D'ESCALIER
@@ -237,7 +221,6 @@ da=TRAPPEHÆLDNING
 ru=УКЛОН ЛЕСТНИЦЫ
 uk=НАХИЛ СХОДІВ
 zh=楼梯坡度
-ar=ميل السلم
 
 en=How steep before it counts as stairs.
 fr=Pente à partir de laquelle on compte un escalier.
@@ -251,7 +234,6 @@ da=Hvor stejlt før det tæller som trapper.
 ru=С какой крутизны поверхность считается лестницей.
 uk=З якої крутизни поверхня вважається сходами.
 zh=多陡才视为楼梯。
-ar=درجة الانحدار التي يعد عندها سلما.
 
 en=FLAT SLOPE
 fr=SEUIL DE PLAT
@@ -265,7 +247,6 @@ da=FLAD HÆLDNING
 ru=УКЛОН ПОЛА
 uk=НАХИЛ ПІДЛОГИ
 zh=平地坡度
-ar=ميل مستو
 
 en=Below this the ground counts as flat.
 fr=En dessous, le sol compte comme plat.
@@ -279,7 +260,6 @@ da=Under dette tæller underlaget som fladt.
 ru=Ниже этого уклона поверхность считается ровной.
 uk=Нижче цього земля вважається рівною.
 zh=低于此值的地面视为平地。
-ar=تحت هذا تعد الأرض مستوية.
 
 en=BLEND SPEED
 fr=VITESSE DE TRANSITION
@@ -293,7 +273,6 @@ da=OVERGANGSHASTIGHED
 ru=СКОРОСТЬ ПЕРЕХОДА
 uk=ШВИДКІСТЬ ПЕРЕХОДУ
 zh=过渡速度
-ar=سرعة المزج
 
 en=How fast smoothing fades in and out.
 fr=Vitesse d'activation et de désactivation du lissage.
@@ -307,7 +286,6 @@ da=Hvor hurtigt udjævningen tones ind og ud.
 ru=Как быстро сглаживание включается и выключается.
 uk=Як швидко згладжування вмикається й вимикається.
 zh=平滑淡入淡出的速度。
-ar=سرعة ظهور التنعيم وتلاشيه.
 
 en=LIMIT
 fr=LIMITE
@@ -321,7 +299,6 @@ da=GRÆNSE
 ru=ПРЕДЕЛ
 uk=ЛІМІТ
 zh=限制
-ar=الحد
 
 en=Safety limit on how far the body can shift.
 fr=Limite de sécurité du décalage du corps.
@@ -335,7 +312,6 @@ da=Sikkerhedsgrænse for, hvor langt kroppen kan forskydes.
 ru=Защитный предел смещения тела.
 uk=Запобіжний ліміт зсуву тіла.
 zh=身体可偏移距离的安全上限。
-ar=حد أمان لمدى إزاحة الجسد.
 
 en=SNAP DISTANCE
 fr=DISTANCE DE RECALAGE
@@ -349,7 +325,6 @@ da=SPRINGAFSTAND
 ru=ДИСТАНЦИЯ СБРОСА
 uk=ВІДСТАНЬ СКИДАННЯ
 zh=重置距离
-ar=مسافة القفز
 
 en=Bigger jumps (like teleports) reset smoothing.
 fr=Les sauts plus grands (comme les téléportations) réinitialisent le lissage.
@@ -363,7 +338,6 @@ da=Større spring (som teleporteringer) nulstiller udjævningen.
 ru=Скачки больше этого (как телепорты) сбрасывают сглаживание.
 uk=Більші стрибки (як-от телепорти) скидають згладжування.
 zh=更大的跳变（如传送）会重置平滑。
-ar=القفزات الأكبر (كالانتقال الفوري) تعيد ضبط التنعيم.
 
 en=CROUCH FOOT IK ON STAIRS
 fr=IK PIEDS ACCROUPI DANS L'ESCALIER
@@ -377,7 +351,6 @@ da=FOD-IK PÅ HUG PÅ TRAPPER
 ru=IK СТОП В ПРИСЕДЕ НА ЛЕСТНИЦАХ
 uk=IK НІГ НАВПРИСІДКИ НА СХОДАХ
 zh=楼梯蹲姿脚部 IK
-ar=تثبيت القدمين منحنيا على السلالم
 
 en=Keep feet planted on steps while crouching.
 fr=Garde les pieds posés sur les marches en position accroupie.
@@ -391,4 +364,3 @@ da=Hold fødderne plantet på trinene, mens du er på hug.
 ru=Ноги стоят на ступеньках, пока вы пригнулись.
 uk=Ноги стоять на сходинках, коли ви навприсідки.
 zh=蹲伏时让双脚贴合台阶。
-ar=إبقاء القدمين ثابتتين على الدرجات أثناء الانحناء.
