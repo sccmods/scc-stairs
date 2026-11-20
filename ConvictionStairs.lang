@@ -1,0 +1,394 @@
+# ConvictionStairs: the INI's ;@ text in every language the mod manager offers. UTF-8.
+# One group per English text (en=...), then each language. check-ini lists what is missing.
+
+en=SMOOTH STAIRS
+fr=ESCALIERS FLUIDES
+it=SCALE FLUIDE
+de=FLÜSSIGE TREPPEN
+es=ESCALERAS SUAVES
+nb=JEVNE TRAPPER
+nl=VLOEIENDE TRAPPEN
+sv=MJUKA TRAPPOR
+da=GLIDENDE TRAPPER
+ru=ПЛАВНЫЕ ЛЕСТНИЦЫ
+uk=ПЛАВНІ СХОДИ
+zh=平滑楼梯
+ar=سلالم سلسة
+
+en=Characters walk smoothly up and down stairs.
+fr=Les personnages montent et descendent les escaliers en douceur.
+it=I personaggi salgono e scendono le scale in modo fluido.
+de=Figuren gehen flüssig Treppen hinauf und hinab.
+es=Los personajes suben y bajan escaleras con suavidad.
+nb=Figurer går jevnt opp og ned trapper.
+nl=Personages lopen vloeiend de trap op en af.
+sv=Figurer går mjukt upp och ner för trappor.
+da=Figurer går glidende op og ned ad trapper.
+ru=Персонажи плавно ходят по лестницам вверх и вниз.
+uk=Персонажі плавно ходять сходами вгору й униз.
+zh=角色上下楼梯更平滑。
+ar=تصعد الشخصيات السلالم وتنزلها بسلاسة.
+
+en=ENABLE
+fr=ACTIVER
+it=ATTIVA
+de=AKTIVIEREN
+es=ACTIVAR
+nb=AKTIVER
+nl=INSCHAKELEN
+sv=AKTIVERA
+da=AKTIVÉR
+ru=ВКЛЮЧИТЬ
+uk=УВІМКНУТИ
+zh=启用
+ar=تفعيل
+
+en=Turns this mod's effect on.
+fr=Active l'effet de ce mod.
+it=Attiva l'effetto di questa mod.
+de=Schaltet die Mod ein.
+es=Activa el efecto de este mod.
+nb=Slår på effekten av modden.
+nl=Schakelt het effect van deze mod in.
+sv=Slår på moddens effekt.
+da=Slår moddens effekt til.
+ru=Включает эффект этого мода.
+uk=Вмикає дію цього моду.
+zh=开启此模组的效果。
+ar=يشغل تأثير هذا التعديل.
+
+en=ONLY THE PLAYER
+fr=JOUEUR UNIQUEMENT
+it=SOLO IL GIOCATORE
+de=NUR DER SPIELER
+es=SOLO EL JUGADOR
+nb=BARE SPILLEREN
+nl=ALLEEN DE SPELER
+sv=BARA SPELAREN
+da=KUN SPILLEREN
+ru=ТОЛЬКО ИГРОК
+uk=ЛИШЕ ГРАВЕЦЬ
+zh=仅限玩家
+ar=اللاعب فقط
+
+en=Only you get smooth stairs, not other characters.
+fr=Vous seul en profitez, pas les autres personnages.
+it=Le scale fluide valgono solo per te, non per gli altri personaggi.
+de=Nur du bekommst flüssige Treppen, nicht andere Figuren.
+es=Solo tú subes las escaleras con suavidad, no los demás personajes.
+nb=Bare du får jevne trapper, ikke andre figurer.
+nl=Alleen jij krijgt vloeiende trappen, andere personages niet.
+sv=Bara du får mjuka trappor, inte andra figurer.
+da=Kun du får glidende trapper, ikke andre figurer.
+ru=Плавные лестницы только для вас, не для других персонажей.
+uk=Плавні сходи лише для вас, не для інших персонажів.
+zh=只有你享有平滑楼梯，其他角色不受影响。
+ar=أنت فقط تحصل على السلالم السلسة، لا الشخصيات الأخرى.
+
+en=SLOPE WINDOW
+fr=FENÊTRE DE PENTE
+it=FINESTRA PENDENZA
+de=NEIGUNGSFENSTER
+es=VENTANA DE PENDIENTE
+nb=HELNINGSVINDU
+nl=HELLINGSVENSTER
+sv=LUTNINGSFÖNSTER
+da=HÆLDNINGSVINDUE
+ru=ОКНО УКЛОНА
+uk=ВІКНО НАХИЛУ
+zh=坡度窗口
+ar=مدى قياس الميل
+
+en=How far ahead the stair slope is measured.
+fr=Distance devant vous sur laquelle la pente est mesurée.
+it=Fin dove viene misurata in avanti la pendenza delle scale.
+de=Wie weit voraus die Treppenneigung gemessen wird.
+es=A qué distancia por delante se mide la pendiente de la escalera.
+nb=Hvor langt frem trappehelningen måles.
+nl=Hoe ver vooruit de helling van de trap wordt gemeten.
+sv=Hur långt fram trapplutningen mäts.
+da=Hvor langt frem trappens hældning måles.
+ru=Как далеко вперед измеряется уклон лестницы.
+uk=Як далеко вперед вимірюється нахил сходів.
+zh=向前测量楼梯坡度的距离。
+ar=المسافة الأمامية التي يقاس فيها ميل السلم.
+
+en=SLOPE SMOOTH
+fr=LISSAGE DE PENTE
+it=SMUSSAMENTO PENDENZA
+de=NEIGUNGSGLÄTTUNG
+es=SUAVIZADO DE PENDIENTE
+nb=HELNINGSUTJEVNING
+nl=HELLING AFVLAKKEN
+sv=LUTNINGSUTJÄMNING
+da=HÆLDNINGSUDJÆVNING
+ru=СГЛАЖИВАНИЕ УКЛОНА
+uk=ЗГЛАДЖУВАННЯ НАХИЛУ
+zh=坡度平滑
+ar=تنعيم الميل
+
+en=Higher = steadier, lower = reacts faster.
+fr=Plus haut = plus stable, plus bas = réagit plus vite.
+it=Più alto = più stabile, più basso = reagisce più in fretta.
+de=Höher = ruhiger, niedriger = reagiert schneller.
+es=Más alto = más estable, más bajo = reacciona antes.
+nb=Høyere = stødigere, lavere = reagerer raskere.
+nl=Hoger = stabieler, lager = reageert sneller.
+sv=Högre = stadigare, lägre = reagerar snabbare.
+da=Højere = mere stabil, lavere = reagerer hurtigere.
+ru=Выше = стабильнее, ниже = быстрее реакция.
+uk=Більше = стабільніше, менше = швидша реакція.
+zh=越高 = 越稳定，越低 = 反应越快。
+ar=أعلى = أكثر ثباتا، أقل = استجابة أسرع.
+
+en=FOLLOW DISTANCE
+fr=DISTANCE DE SUIVI
+it=DISTANZA DI INSEGUIMENTO
+de=FOLGEABSTAND
+es=DISTANCIA DE SEGUIMIENTO
+nb=FØLGEAVSTAND
+nl=VOLGAFSTAND
+sv=FÖLJAVSTÅND
+da=FØLGEAFSTAND
+ru=ДИСТАНЦИЯ СЛЕДОВАНИЯ
+uk=ВІДСТАНЬ СТЕЖЕННЯ
+zh=跟随距离
+ar=مسافة التتبع
+
+en=Higher = less bobbing on each step.
+fr=Plus haut = moins de rebond à chaque marche.
+it=Più alto = meno oscillazione a ogni gradino.
+de=Höher = weniger Wippen bei jeder Stufe.
+es=Más alto = menos balanceo en cada escalón.
+nb=Høyere = mindre gynging på hvert trinn.
+nl=Hoger = minder deinen bij elke tree.
+sv=Högre = mindre gungning vid varje steg.
+da=Højere = mindre vippen på hvert trin.
+ru=Выше = меньше покачивания на каждой ступеньке.
+uk=Більше = менше погойдування на кожній сходинці.
+zh=越高 = 每级台阶的起伏越小。
+ar=أعلى = اهتزاز أقل على كل درجة.
+
+en=SETTLE TIME
+fr=STABILISATION
+it=TEMPO DI ASSESTAMENTO
+de=EINPENDELZEIT
+es=TIEMPO DE AJUSTE
+nb=STABILISERINGSTID
+nl=INSTELTIJD
+sv=STABILISERINGSTID
+da=INDSVINGNINGSTID
+ru=ВРЕМЯ ОСЕДАНИЯ
+uk=ЧАС ОСІДАННЯ
+zh=稳定时间
+ar=وقت الاستقرار
+
+en=How long the body takes to settle on steps.
+fr=Temps que met le corps à se poser sur les marches.
+it=Quanto impiega il corpo ad assestarsi sui gradini.
+de=Wie lange der Körper braucht, um sich auf Stufen einzupendeln.
+es=Cuánto tarda el cuerpo en asentarse en los escalones.
+nb=Hvor lang tid kroppen bruker på å falle til ro på trinn.
+nl=Hoe lang het lichaam nodig heeft om op treden tot rust te komen.
+sv=Hur lång tid kroppen behöver för att sätta sig på trappstegen.
+da=Hvor længe kroppen er om at falde til ro på trinene.
+ru=Сколько времени тело оседает на ступеньках.
+uk=Скільки часу тіло осідає на сходинках.
+zh=身体在台阶上稳定所需的时间。
+ar=المدة التي يحتاجها الجسد للاستقرار على الدرجات.
+
+en=FOOT BIAS
+fr=DÉCALAGE DES PIEDS
+it=CORREZIONE PIEDI
+de=FUSSVERSATZ
+es=AJUSTE DE PIES
+nb=FOTJUSTERING
+nl=VOETCORRECTIE
+sv=FOTJUSTERING
+da=FODFORSKYDNING
+ru=СМЕЩЕНИЕ СТОП
+uk=ЗСУВ СТУПНІВ
+zh=脚部偏移
+ar=إزاحة القدم
+
+en=Raise if the body floats on stairs, lower if feet sink.
+fr=Augmentez si le corps flotte sur les marches, baissez si les pieds s'enfoncent.
+it=Alza se il corpo fluttua sulle scale, abbassa se i piedi affondano.
+de=Erhöhen, wenn der Körper auf Treppen schwebt, senken, wenn die Füße einsinken.
+es=Súbelo si el cuerpo flota en las escaleras, bájalo si los pies se hunden.
+nb=Øk hvis kroppen svever i trapper, senk hvis føttene synker.
+nl=Verhoog als het lichaam boven de trap zweeft, verlaag als voeten wegzakken.
+sv=Höj om kroppen svävar i trappor, sänk om fötterna sjunker.
+da=Hæv, hvis kroppen svæver på trapper, sænk, hvis fødderne synker.
+ru=Повысьте, если тело парит над лестницей, понизьте, если ноги проваливаются.
+uk=Збільште, якщо тіло зависає над сходами, зменште, якщо ноги провалюються.
+zh=身体在楼梯上悬空时调高，脚陷入时调低。
+ar=ارفعه إن طفا الجسد فوق السلالم، واخفضه إن غاصت القدمان.
+
+en=STAIR SLOPE
+fr=PENTE D'ESCALIER
+it=PENDENZA SCALE
+de=TREPPENNEIGUNG
+es=PENDIENTE DE ESCALERA
+nb=TRAPPEHELNING
+nl=TRAPHELLING
+sv=TRAPPLUTNING
+da=TRAPPEHÆLDNING
+ru=УКЛОН ЛЕСТНИЦЫ
+uk=НАХИЛ СХОДІВ
+zh=楼梯坡度
+ar=ميل السلم
+
+en=How steep before it counts as stairs.
+fr=Pente à partir de laquelle on compte un escalier.
+it=Pendenza oltre cui conta come scala.
+de=Ab welcher Steilheit es als Treppe zählt.
+es=Inclinación a partir de la cual cuenta como escalera.
+nb=Hvor bratt før det regnes som trapp.
+nl=Hoe steil voordat het als trap telt.
+sv=Hur brant innan det räknas som trappa.
+da=Hvor stejlt før det tæller som trapper.
+ru=С какой крутизны поверхность считается лестницей.
+uk=З якої крутизни поверхня вважається сходами.
+zh=多陡才视为楼梯。
+ar=درجة الانحدار التي يعد عندها سلما.
+
+en=FLAT SLOPE
+fr=SEUIL DE PLAT
+it=PENDENZA PIANA
+de=FLACHE NEIGUNG
+es=PENDIENTE PLANA
+nb=FLAT HELNING
+nl=VLAKKE HELLING
+sv=PLAN LUTNING
+da=FLAD HÆLDNING
+ru=УКЛОН ПОЛА
+uk=НАХИЛ ПІДЛОГИ
+zh=平地坡度
+ar=ميل مستو
+
+en=Below this the ground counts as flat.
+fr=En dessous, le sol compte comme plat.
+it=Sotto questo valore il terreno conta come piano.
+de=Darunter zählt der Boden als flach.
+es=Por debajo de esto, el suelo cuenta como plano.
+nb=Under dette regnes bakken som flat.
+nl=Hieronder telt de grond als vlak.
+sv=Under detta räknas marken som plan.
+da=Under dette tæller underlaget som fladt.
+ru=Ниже этого уклона поверхность считается ровной.
+uk=Нижче цього земля вважається рівною.
+zh=低于此值的地面视为平地。
+ar=تحت هذا تعد الأرض مستوية.
+
+en=BLEND SPEED
+fr=VITESSE DE TRANSITION
+it=VELOCITÀ TRANSIZIONE
+de=ÜBERGANGSTEMPO
+es=RAPIDEZ DE TRANSICIÓN
+nb=OVERGANGSFART
+nl=OVERGANGSSNELHEID
+sv=ÖVERGÅNGSFART
+da=OVERGANGSHASTIGHED
+ru=СКОРОСТЬ ПЕРЕХОДА
+uk=ШВИДКІСТЬ ПЕРЕХОДУ
+zh=过渡速度
+ar=سرعة المزج
+
+en=How fast smoothing fades in and out.
+fr=Vitesse d'activation et de désactivation du lissage.
+it=Velocità con cui lo smussamento entra ed esce.
+de=Wie schnell die Glättung ein- und ausblendet.
+es=Rapidez con la que el suavizado entra y sale.
+nb=Hvor fort utjevningen tones inn og ut.
+nl=Hoe snel het afvlakken in- en uitfadet.
+sv=Hur snabbt utjämningen tonas in och ut.
+da=Hvor hurtigt udjævningen tones ind og ud.
+ru=Как быстро сглаживание включается и выключается.
+uk=Як швидко згладжування вмикається й вимикається.
+zh=平滑淡入淡出的速度。
+ar=سرعة ظهور التنعيم وتلاشيه.
+
+en=LIMIT
+fr=LIMITE
+it=LIMITE
+de=LIMIT
+es=LÍMITE
+nb=GRENSE
+nl=LIMIET
+sv=GRÄNS
+da=GRÆNSE
+ru=ПРЕДЕЛ
+uk=ЛІМІТ
+zh=限制
+ar=الحد
+
+en=Safety limit on how far the body can shift.
+fr=Limite de sécurité du décalage du corps.
+it=Limite di sicurezza allo spostamento del corpo.
+de=Sicherheitsgrenze, wie weit sich der Körper verschieben kann.
+es=Límite de seguridad de cuánto puede desplazarse el cuerpo.
+nb=Sikkerhetsgrense for hvor langt kroppen kan forskyves.
+nl=Veiligheidslimiet voor hoe ver het lichaam kan verschuiven.
+sv=Säkerhetsgräns för hur långt kroppen kan förskjutas.
+da=Sikkerhedsgrænse for, hvor langt kroppen kan forskydes.
+ru=Защитный предел смещения тела.
+uk=Запобіжний ліміт зсуву тіла.
+zh=身体可偏移距离的安全上限。
+ar=حد أمان لمدى إزاحة الجسد.
+
+en=SNAP DISTANCE
+fr=DISTANCE DE RECALAGE
+it=DISTANZA DI SCATTO
+de=SPRUNGDISTANZ
+es=DISTANCIA DE REINICIO
+nb=HOPPAVSTAND
+nl=SPRONGAFSTAND
+sv=SNÄPPAVSTÅND
+da=SPRINGAFSTAND
+ru=ДИСТАНЦИЯ СБРОСА
+uk=ВІДСТАНЬ СКИДАННЯ
+zh=重置距离
+ar=مسافة القفز
+
+en=Bigger jumps (like teleports) reset smoothing.
+fr=Les sauts plus grands (comme les téléportations) réinitialisent le lissage.
+it=Salti più ampi (come i teletrasporti) azzerano lo smussamento.
+de=Größere Sprünge (etwa Teleports) setzen die Glättung zurück.
+es=Los saltos mayores (como teletransportes) reinician el suavizado.
+nb=Større hopp (som teleportering) nullstiller utjevningen.
+nl=Grotere sprongen (zoals teleports) resetten het afvlakken.
+sv=Större hopp (som teleporteringar) nollställer utjämningen.
+da=Større spring (som teleporteringer) nulstiller udjævningen.
+ru=Скачки больше этого (как телепорты) сбрасывают сглаживание.
+uk=Більші стрибки (як-от телепорти) скидають згладжування.
+zh=更大的跳变（如传送）会重置平滑。
+ar=القفزات الأكبر (كالانتقال الفوري) تعيد ضبط التنعيم.
+
+en=CROUCH FOOT IK ON STAIRS
+fr=IK PIEDS ACCROUPI DANS L'ESCALIER
+it=IK PIEDI ACCOVACCIATO SULLE SCALE
+de=FUSS-IK GEDUCKT AUF TREPPEN
+es=IK DE PIES AGACHADO EN ESCALERAS
+nb=FOT-IK I TRAPPER (HUKET)
+nl=VOET-IK GEHURKT OP TRAP
+sv=FOT-IK I TRAPPOR VID HUKNING
+da=FOD-IK PÅ HUG PÅ TRAPPER
+ru=IK СТОП В ПРИСЕДЕ НА ЛЕСТНИЦАХ
+uk=IK НІГ НАВПРИСІДКИ НА СХОДАХ
+zh=楼梯蹲姿脚部 IK
+ar=تثبيت القدمين منحنيا على السلالم
+
+en=Keep feet planted on steps while crouching.
+fr=Garde les pieds posés sur les marches en position accroupie.
+it=Tiene i piedi sui gradini quando sei accovacciato.
+de=Füße bleiben beim Ducken fest auf den Stufen.
+es=Mantiene los pies apoyados en los escalones al agacharte.
+nb=Hold føttene plantet på trinn når du er huket.
+nl=Houd voeten op de treden als je gehurkt zit.
+sv=Håll fötterna på trappstegen när du hukar.
+da=Hold fødderne plantet på trinene, mens du er på hug.
+ru=Ноги стоят на ступеньках, пока вы пригнулись.
+uk=Ноги стоять на сходинках, коли ви навприсідки.
+zh=蹲伏时让双脚贴合台阶。
+ar=إبقاء القدمين ثابتتين على الدرجات أثناء الانحناء.
