@@ -1,6 +1,9 @@
 // ConvictionStairs v3 - Ultimate ASI Loader plugin for Splinter Cell: Conviction (PC, 32-bit).
 // Makes characters walk up and down stairs with the body moving along a smooth ramp.
 //
+// Builds: retail 1.04 (the addresses below) and the Ubisoft Connect 2015 build (scc::VA, see Game layout);
+// any other build is left alone.
+//
 // What the game does (Conviction_game.exe, image base 0x400000):
 //   CSCAnimModel (vtable 0x10DAB54) update 0x83BE5C (called at 0x840B1C, thiscall(pose = model+0x100,
 //   double time), ret 0xC) places the mesh root at the collision cylinder's base
@@ -126,10 +129,10 @@ void LoadSettings(bool log) {
 }
 
 // ---------------------------------------------------------------------------------------------
-// Game layout
+// Game layout: scc::VA(retail 1.04, Ubisoft Connect 2015), 0 on any other build (Install refuses it)
 // ---------------------------------------------------------------------------------------------
-constexpr DWORD kUpdateFn = 0x83BE5C;
-constexpr DWORD kUpdateSite = 0x840B1C;   // E8 -> 0x83BE5C
+const DWORD kUpdateFn = scc::VA(0x83BE5C, 0x83C013);
+const DWORD kUpdateSite = scc::VA(0x840B1C, 0x840CD3);  // E8 -> kUpdateFn
 constexpr DWORD kActorOfs = 0xC68;        // CSCAnimModel::m_pActor
 constexpr DWORD kFeetIKOfs = 0xCC5;       // CSCAnimModel::m_bEnableFeetIK
 constexpr DWORD kInflCount = 0x10F8;      // CSCAnimModel::m_rgRootInfluences.Num
@@ -182,7 +185,7 @@ unsigned g_useClock = 0;
 
 // An evicted entry that had cleared the model's feet IK puts it back, if the model is still a live
 // CSCAnimModel of the same actor (checked under SEH: it may be freed, or its memory reused).
-constexpr DWORD kAnimModelVtbl = 0x010DAB54;
+const DWORD kAnimModelVtbl = scc::VA(0x010DAB54, 0x010DABF4);
 void RestoreEvicted(const Entry* e) {
     if (!e->model || !e->feetIKOff || !e->actor) return;
     BYTE* m = const_cast<BYTE*>(e->model);
@@ -404,15 +407,23 @@ bool SameBytes(DWORD va, const BYTE* bytes, size_t n) {
     }
 }
 
+const DWORD G_NetSession = scc::VA(0x0142DFC4, 0x0142F084);  // != 0: networked lockstep session
+
 bool Networked() {
     __try {
-        return *reinterpret_cast<volatile DWORD*>(0x0142DFC4) != 0;  // networked lockstep session
+        return *reinterpret_cast<volatile DWORD*>(G_NetSession) != 0;
     } __except (EXCEPTION_EXECUTE_HANDLER) {
         return false;
     }
 }
 
 bool Install() {
+    int build = scc::GameBuild();
+    Log("Game build: %s", scc::BuildName(build));
+    if (build == scc::BUILD_UNKNOWN) {
+        Log("Not available on this build; nothing patched");
+        return false;
+    }
     if (!SameBytes(kUpdateFn, kUpdateFnBytes, sizeof(kUpdateFnBytes))) {
         Log("Unexpected bytes at 0x%lX; nothing patched", kUpdateFn);
         return false;
@@ -437,7 +448,7 @@ bool Install() {
     *reinterpret_cast<int*>(p + 1) = static_cast<int>(mine - (kUpdateSite + 5));
     VirtualProtect(p, 5, old, &old);
     FlushInstructionCache(GetCurrentProcess(), p, 5);
-    Log("Hooked anim height update call at 0x%lX (CSCAnimModel 0x83BE5C)", kUpdateSite);
+    Log("Hooked anim height update call at 0x%lX (CSCAnimModel 0x%lX)", kUpdateSite, kUpdateFn);
     return true;
 }
 
