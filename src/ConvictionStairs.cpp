@@ -80,7 +80,7 @@ float Sat(float v) { return Clamp(v, 0.f, 1.f); }
 // Settings
 // ---------------------------------------------------------------------------------------------
 struct Settings {
-    bool enable = true;
+    bool enable = false;
     bool playerOnly = false;         // only player pawns (Pawn+0x64 & 0x100000)
     float slopeWindow = 80.f;        // units of horizontal travel the slope is measured over
     float slopeSmooth = 32.f;        // ... then eased in over this much travel (no jump per step)
@@ -103,7 +103,7 @@ SRWLOCK g_loadLock = SRWLOCK_INIT;     // one reload at a time (Worker and Convi
 void LoadSettings(bool log) {
     Settings s;
     const char* S = "Stairs";
-    s.enable = GetPrivateProfileIntA(S, "Enable", 1, g_ini) != 0;
+    s.enable = GetPrivateProfileIntA(S, "Enable", 0, g_ini) != 0;
     s.playerOnly = GetPrivateProfileIntA(S, "PlayerOnly", 0, g_ini) != 0;
     s.slopeWindow = Clamp(ReadFloat(S, "SlopeWindow", s.slopeWindow), 8.f, 1000.f);
     s.slopeSmooth = Clamp(ReadFloat(S, "SlopeSmooth", s.slopeSmooth), 0.f, 1000.f);

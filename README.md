@@ -1,5 +1,7 @@
 # SMOOTH STAIRS
 
+Disabled by default. Enable SMOOTH STAIRS in the manager to apply it.
+
 Characters walk smoothly up and down stairs.
 
 Co-op: both players need it (it is part of the CO-OP CODE).
